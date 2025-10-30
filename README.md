@@ -2,15 +2,23 @@
 
 <!--
 **Mnyar-Hees/Mnyar-Hees** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+
+### About Me
+I'm **Mnyar HEES**, passionate about **embedded systems, FPGA development, and VHDL programming**.  
+I believe that **persistence and discipline turn the impossible into achievable**.  
+
+
+### 🌱 I’m currently learning
+- **RF (Radio Frequency)**
+- **SystemVerilog**
+
+### 💬 Ask me about
+- FPGA/VHDL designs and simulations
+- Embedded C programming and Nios II
+- Testbench creation and pulsediagram analysis
+- Controller Area Network (CAN) basics
+
+### ⚡ Fun fact
+I enjoy breaking down complex problems step by step and validating solutions both in **simulation** and **on real hardware**.
+
